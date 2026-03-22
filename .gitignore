@@ -1,0 +1,13 @@
+# Datasets
+*.csv
+*.xlsx
+
+# Model weights
+savola_final_model_saved/
+savola_final_model/
+
+# W&B Local logs
+wandb/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
